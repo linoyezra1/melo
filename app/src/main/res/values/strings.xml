@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">מלו</string>
+    <string name="google_maps_key">YOUR_GOOGLE_MAPS_API_KEY</string>
+    
+    <!-- Navigation -->
+    <string name="back">חזור</string>
+    <string name="home">בית</string>
+    <string name="favorites">מועדפים</string>
+    <string name="create_route">צור מסלול</string>
+    
+    <!-- Home Screen -->
+    <string name="what_do_you_want_today">שבא לך לעשות היום?</string>
+    <string name="categories">קטגוריות</string>
+    <string name="popular_this_week">פופולרי השבוע</string>
+    <string name="all_routes">כל המסלולים</string>
+    
+    <!-- Route Details -->
+    <string name="open_in_google_maps">פתחי ב-Google Maps</string>
+    <string name="stops_in_route">תחנות במסלול</string>
+    <string name="navigate_to_destination">נווטי ליעד</string>
+    <string name="distance_from_previous">מרחק מתחנה קודמת: %1$s ק\"מ</string>
+    <string name="open_instagram">פתחי Instagram</string>
+    <string name="like">לייק</string>
+    <string name="unlike">הסר לייק</string>
+    
+    <!-- Comments -->
+    <string name="comments">תגובות</string>
+    <string name="add_comment">הוספת תגובה</string>
+    <string name="comment_hint">כתבי תגובה...</string>
+    <string name="username_hint">שם משתמש</string>
+    <string name="submit_comment">שלחי</string>
+    <string name="no_comments">אין תגובות עדיין. תהיי הראשונה!</string>
+    
+    <!-- Create Route -->
+    <string name="route_title">כותרת המסלול</string>
+    <string name="route_title_hint">לדוגמה: ערב יין עם חברות</string>
+    <string name="route_description">תיאור</string>
+    <string name="route_description_hint">תארי את המסלול...</string>
+    <string name="select_category">בחרי קטגוריה</string>
+    <string name="select_categories">בחרי קטגוריות</string>
+    <string name="add_stop">הוספת תחנה</string>
+    <string name="stops">תחנות</string>
+    <string name="stop_name">שם התחנה</string>
+    <string name="stop_name_hint">לדוגמה: מסעדת רוזה</string>
+    <string name="stop_description">תיאור התחנה</string>
+    <string name="stop_description_hint">תארי את התחנה...</string>
+    <string name="pick_location">בחרי מיקום</string>
+    <string name="instagram_link">קישור Instagram (אופציונלי)</string>
+    <string name="instagram_link_hint">https://instagram.com/...</string>
+    <string name="save_route">שמור מסלול</string>
+    <string name="delete_stop">מחקי תחנה</string>
+    <string name="remove_stop">הסר תחנה</string>
+    
+    <!-- Favorites -->
+    <string name="no_favorites">אין מסלולים מועדפים</string>
+    <string name="no_favorites_description">התחילי ללחוץ על לייק כדי לשמור מסלולים כאן</string>
+    
+    <!-- Categories -->
+    <string name="category_couples">זוגי</string>
+    <string name="category_friends">ערב עם חברים</string>
+    <string name="category_family">משפחתי</string>
+    <string name="category_with_kids">עם ילדים</string>
+    <string name="category_food">אוכל</string>
+    <string name="category_nature">טבע</string>
+    <string name="category_urban">עירוני</string>
+    <string name="category_spontaneous">ספונטני</string>
+    <string name="category_home">בבית</string>
+    
+    <!-- Tips -->
+    <string name="tip">טיפ (אופציונלי)</string>
+    <string name="tip_hint">טיפ או המלצה מיוחדת...</string>
+</resources>
